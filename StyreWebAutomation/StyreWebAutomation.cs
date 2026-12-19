@@ -32,6 +32,7 @@ namespace PlayWrightRunner
             _browser = await _playwright.Chromium.LaunchAsync();
             _page = await _browser.NewPageAsync();
         }
+
         public static async Task LogOnStyreWeb()
         {
             _log("Logger inn på StyreWeb...");
